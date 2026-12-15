@@ -106,3 +106,7 @@ This is the portfolio's governed agent-tool boundary. It can conceptually expose
 safe, approval-gated operations from the infrastructure control plane, model release
 plane, remediation platform, and edge fleet controller—while remaining independently
 runnable with local fixtures.
+
+## Future work
+
+See the [proposed future work](docs/roadmap.md) for staged follow-up and evidence boundaries.
